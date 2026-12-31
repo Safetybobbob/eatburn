@@ -2,241 +2,372 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>먹은만큼 홈트 개인정보처리방침 · Eat &amp; Burn Privacy Policy</title>
-<meta name="description" content="먹은만큼 홈트(Eat & Burn) 앱의 개인정보처리방침">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>먹은만큼 홈트 · Eat &amp; Burn</title>
+<meta name="description" content="먹은만큼 홈트(Eat & Burn): 오늘 먹은 칼로리를 집에서 할 운동 횟수로 바꿔 보여 주는 앱. Turns the calories you ate into home workouts.">
+<meta property="og:title" content="먹은만큼 홈트 · Eat & Burn">
+<meta property="og:description" content="먹은 칼로리, 집에서 운동으로 바꿔 드려요 · Turn what you ate into a home workout">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://safetybobbob.github.io/eatburn/">
+<meta property="og:image" content="https://safetybobbob.github.io/eatburn/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="치킨 1조각은 스쿼트 952회 · 먹은만큼 홈트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d9f76d">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="img/pretendard-sub.woff2" as="font" type="font/woff2" crossorigin>
+<script>{let l;try{l=(location.search.match(/[?&]lang=(ko|en)/)||[])[1]||localStorage.getItem('eb.l')}catch(e){}l=l||((navigator.language||'').toLowerCase().indexOf('ko')===0?'ko':'en');document.documentElement.setAttribute('data-l',l);document.documentElement.lang=l}</script>
 <style>
-:root{--bg:#fffaf0;--ink:#1f2a25;--sub:#5b6b63;--pri:#1d4034;--ac:#d9f76d;--line:#ece5d6;--card:#fff}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word}
-.wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}
-header{display:flex;align-items:center;gap:14px;margin-bottom:6px}
-.logo{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,#eeff9d,#b7e64b 55%,#83ba32);display:grid;place-items:center;flex:none}
-.logo i{width:26px;height:26px;border-radius:50%;background:var(--pri);display:grid;place-items:center}
-.logo i b{width:10px;height:12px;border-radius:3px 3px 4px 4px;background:#ff6c50;display:block}
-h1{font-size:24px;line-height:1.3;margin:0;color:var(--pri);letter-spacing:-.02em}
-.lang{display:flex;gap:8px;margin:18px 0 8px}
-.lang a{padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--pri);text-decoration:none;font-weight:700;font-size:14px}
-.meta{color:var(--sub);font-size:14px;margin:4px 0 0}
-.sum{background:var(--pri);color:#fff;border-radius:18px;padding:18px 20px;margin:22px 0 10px}
-.sum b{color:var(--ac)}
-.sum ul{margin:6px 0 0;padding-left:20px}
-h2{font-size:19px;color:var(--pri);margin:34px 0 8px;padding-top:6px;letter-spacing:-.01em}
-h3{font-size:16px;margin:18px 0 4px}
-p{margin:6px 0}
-ul{margin:6px 0;padding-left:22px}
-li{margin:3px 0}
-table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;margin:8px 0;font-size:15px}
-th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
-th{background:#f4f0e6;color:var(--pri);font-size:14px}
-td:first-child,th:first-child{width:34%;font-weight:700;color:var(--pri)}
-tr:last-child td{border-bottom:0}
-td small{color:var(--sub)}
-.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0}
-.fill{background:#fff3a6;border-radius:4px;padding:0 4px}
-hr{border:0;border-top:2px dashed var(--line);margin:48px 0 10px}
-footer{color:var(--sub);font-size:13px;margin-top:40px}
-a{color:var(--pri)}
+@font-face{font-family:"EB Pretendard";src:url(img/pretendard-sub.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--lime:#d9f76d;--g:#163328;--g3:#0f251c;--coral:#ff6c50;--cream:#fffaf0;--peach:#ffeedd;--ink:#15221c;--sub:#56665e;--line:#e8dfcd;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 "EB Pretendard","Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[data-l="en"] .ko,html:not([data-l="en"]) .en{display:none!important}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h2{font-size:clamp(30px,4.6vw,52px);font-weight:900;letter-spacing:-.04em;line-height:1.06}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(64px,9vw,120px)}
+.lede{font-size:clamp(17px,1.6vw,19px);color:var(--sub);max-width:34em;margin-top:18px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:12px}
+
+/* 위 띠: 첫 화면과 같은 연두 */
+.top{position:sticky;top:0;z-index:30;background:rgba(217,247,109,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--g)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:17px;letter-spacing:-.02em}
+.brand img{width:36px;height:36px;border-radius:11px;box-shadow:0 0 0 1.5px rgba(22,51,40,.12)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+.nav a{text-decoration:none;font-size:15px;font-weight:800;padding:10px 12px;border-radius:999px}
+.nav a:hover{background:rgba(22,51,40,.08)}
+.lg{display:flex;background:rgba(22,51,40,.1);border-radius:999px;padding:3px;margin-left:8px}
+.lg button{border:0;background:none;font-size:13px;font-weight:900;min-width:40px;height:34px;border-radius:999px;color:var(--g)}
+.lg button[aria-pressed="true"]{background:var(--g);color:var(--lime)}
+@media(max-width:760px){.nav a.wide{display:none}}
+
+/* 첫 화면: 문장이 곧 계산기 */
+.hero{background:var(--lime);color:var(--g);overflow:hidden}
+.hero .wrap{display:grid;gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(20px,4vw,56px);padding-bottom:clamp(40px,6vw,80px)}
+@media(min-width:980px){.hero .wrap{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:calc(100svh - 64px);max-height:940px}}
+.say{font-size:clamp(40px,6.4vw,84px);font-weight:900;line-height:1.04;letter-spacing:-.05em}
+.say .f,.say .v{text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.12em;text-decoration-color:var(--coral)}
+.say .v{font-variant-numeric:tabular-nums}
+.exs{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.exs button{display:flex;flex-direction:column;align-items:flex-start;border:2px solid rgba(22,51,40,.22);background:transparent;border-radius:16px;padding:8px 14px;min-height:56px;text-align:left;line-height:1.25}
+.exs button b{font-size:14px;font-weight:700}
+.exs button span{font-size:17px;font-weight:900;letter-spacing:-.02em}
+.exs button[aria-pressed="true"]{background:var(--g);border-color:var(--g);color:var(--lime)}
+.fr{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px;margin-top:22px}
+@media(max-width:979px){.fr{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:84px;overflow-x:auto;scroll-snap-type:x proximity;padding:2px 2px 8px;margin:22px -2px 0}.fr button{scroll-snap-align:start}}
+.fr button{position:relative;border:0;background:rgba(255,255,255,.55);border-radius:18px;padding:6px 4px 8px;text-align:center;font-size:13px;font-weight:800;line-height:1.2;transition:background .15s,transform .15s}
+.fr button:hover{background:#fff}
+.fr button:active{transform:scale(.95)}
+.fr button img{width:58px;height:58px;margin:0 auto 2px}
+.fr button[aria-pressed="true"]{background:#fff;box-shadow:inset 0 0 0 2.5px var(--g)}
+.fr i{position:absolute;top:4px;right:4px;min-width:22px;height:22px;border-radius:11px;background:var(--coral);color:#fff;font-style:normal;font-size:12px;font-weight:900;line-height:22px;padding:0 6px}
+.hint{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:16px;font-size:14px;color:#3d5a4c}
+.hint label{display:flex;align-items:center;gap:10px;font-weight:700}
+.hint input{width:150px;accent-color:var(--g);height:44px}
+.hint output{font-weight:900;color:var(--g);min-width:5.5em}
+.lead{font-size:clamp(17px,1.6vw,19px);margin-top:30px;max-width:30em;color:#25453a}
+.soon{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:var(--g);color:#fff;font-weight:800;padding:0 22px;height:54px;border-radius:16px}
+.soon i{width:10px;height:10px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 5px rgba(255,108,80,.3)}
+/* 영상 틀 (영상 없으면 반려동물 그림) */
+.vid{position:relative;border-radius:36px;overflow:hidden;background:radial-gradient(90% 70% at 50% 100%,#2c5a46,var(--g) 70%);aspect-ratio:8/7;box-shadow:0 30px 70px rgba(22,51,40,.28);isolation:isolate}
+@media(max-width:979px){.vid{aspect-ratio:16/9;order:-1;border-radius:24px}}
+.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:84% 50%}
+.aiv{position:absolute;left:14px;top:14px;z-index:3;background:rgba(22,51,40,.72);color:#fff;font-size:12px;font-weight:700;line-height:1;padding:7px 10px;border-radius:999px}
+.vid.nov .aiv,.vid.nov .pp{display:none}
+.pp{position:absolute;left:8px;bottom:8px;z-index:3;width:44px;height:44px;border:0;border-radius:50%;background:rgba(22,51,40,.72);color:#fff;display:grid;place-items:center}
+.pp svg{width:18px;height:18px;fill:currentColor}
+.pp .go,.pp.off .st{display:none}.pp.off .go{display:block}
+.any{background:#fff}
+.clips{display:grid;gap:clamp(18px,3vw,36px);margin-top:34px}
+@media(min-width:760px){.clips{grid-template-columns:1fr 1fr}}
+.clip{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--g)}
+.clip video{width:100%;height:100%;object-fit:cover}
+.clips h3{margin-top:16px;font-size:clamp(20px,2.2vw,26px);font-weight:900;letter-spacing:-.03em}
+.clips p{margin-top:4px;color:#3d5a4c}
+.vid .pst{position:absolute;inset:0;display:none}
+.vid.nov video{display:none}.vid.nov .pst{display:block}
+.pst .dog,.pst .cat{position:absolute;bottom:-3%;width:56%}
+.pst .dog{left:-4%}.pst .cat{right:-4%}
+.pst p{position:absolute;left:8%;top:8%;right:8%;color:#d6e6dd;font-size:clamp(15px,1.4vw,18px);font-weight:700;line-height:1.45}
+.pst p b{display:block;color:#fff;font-size:clamp(24px,2.6vw,34px);font-weight:900;letter-spacing:-.03em;line-height:1.15;margin-bottom:6px}
+.stk{position:absolute;right:5%;top:5%;width:27%;z-index:2}
+@media(max-width:979px){.stk{width:22%;top:5%;right:4%}}
+.stk img{width:100%}
+.stk.pop img{animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{0%{transform:scale(.6) rotate(-8deg);opacity:.3}100%{transform:none;opacity:1}}
+
+/* 쓰는 법 */
+.how{background:var(--g);color:#fff}
+.how .lede{color:#b9cdc3}
+.ph{position:relative;width:min(270px,100%);margin:0 auto;border-radius:44px;padding:10px;background:linear-gradient(150deg,#3b4a43,#0a1410 55%,#26332d);box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,255,255,.12)}
+.ph img{width:100%;aspect-ratio:1/2;object-fit:cover;object-position:top;border-radius:35px;background:#fffaf0}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:clamp(18px,3vw,40px);margin-top:48px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.rail>div{scroll-snap-align:start}
+.rail h3{font-size:24px;font-weight:900;letter-spacing:-.02em;margin:28px 0 8px;color:var(--lime)}
+.rail p{color:#cfe0d7}
+
+/* 정직한 계산 */
+.cmp{display:grid;gap:26px;margin-top:44px}
+@media(min-width:860px){.cmp{grid-template-columns:1fr 1fr;gap:56px}}
+.cmp h3{font-size:20px;font-weight:800;color:var(--g);margin-bottom:12px;letter-spacing:-.02em}
+.cb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;margin:12px 0}
+.cb span{font-size:15px;color:var(--sub)}
+.cb i{grid-column:1/-1;height:18px;border-radius:9px;background:#efe8d8;display:block}
+.cb i s{display:block;height:100%;border-radius:9px;background:#b9b2a2}
+.cb.me i s{background:var(--g)}
+.cb strong{font-size:22px;font-weight:900;color:#8a8475}
+.cb.me strong{color:var(--g)}
+
+/* 반려동물 */
+.pet{background:var(--peach);overflow:hidden}
+.pgrid{display:grid;gap:40px;align-items:center}
+@media(min-width:960px){.pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.pvis{position:relative;display:grid;place-items:center;min-height:440px}
+.pvis .ph{width:min(260px,58vw);z-index:1;box-shadow:0 30px 60px rgba(120,70,30,.25),inset 0 0 0 1.5px rgba(255,255,255,.12)}
+.pvis .dog,.pvis .cat{position:absolute;width:clamp(150px,22vw,230px);z-index:2}
+.pvis .dog{left:-2%;bottom:-4%}.pvis .cat{right:-2%;bottom:-4%}
+.pvis:before{content:"";position:absolute;width:88%;aspect-ratio:1;border-radius:50%;background:#ffd9b8}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px;max-width:480px}
+.acts div{background:#fff;border-radius:22px;padding:12px 6px 10px;text-align:center;font-weight:800;font-size:15px;color:var(--g)}
+.acts img{width:56px;height:56px;margin:0 auto 2px}
+.pet .fine{color:#7a6a5c;margin-top:18px;font-size:14px;max-width:34em}
+
+/* 기능 */
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px 40px;margin-top:48px}
+.feats div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:4px 16px;align-items:start}
+.feats svg{grid-row:span 2;width:48px;height:48px;padding:11px;border-radius:15px;background:var(--lime);color:var(--g)}
+.feats b{font-size:18px;font-weight:800;color:var(--g);letter-spacing:-.02em}
+.feats p{font-size:15px;color:var(--sub)}
+
+/* 약속 */
+.prom{background:var(--g);color:#fff}
+.prom h2{font-size:clamp(40px,7vw,96px);line-height:1;letter-spacing:-.055em;color:var(--lime)}
+.three{display:grid;gap:26px;margin-top:44px}
+@media(min-width:820px){.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}}
+.three h3{font-size:21px;font-weight:800;margin-bottom:6px}
+.three p{color:#b9cdc3;font-size:16px}
+.prom .more{margin-top:36px;color:#cfe0d7}
+.prom .more a{color:var(--lime);font-weight:700}
+.note{margin-top:44px;padding:18px 22px;border-radius:18px;background:rgba(255,255,255,.06);color:#a9c2b6;font-size:14px;line-height:1.6}
+footer{background:var(--g3);color:#a9c2b6;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;padding-block:36px 44px}
+footer a{color:#fff;font-weight:700;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .brand{margin-right:auto}
+footer small{width:100%;color:#6f8a7d;font-size:13px;line-height:1.7}
+footer small span{display:inline-block;margin-right:16px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stk.pop img{animation:none}.fr button{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<header><span class="logo" aria-hidden="true"><i><b></b></i></span><h1>먹은만큼 홈트<br>개인정보처리방침</h1></header>
-<nav class="lang"><a href="#ko">한국어</a><a href="#en">English</a></nav>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#"><img src="img/icon.png" alt="" width="36" height="36"><span class="ko">먹은만큼 홈트</span><span class="en">Eat &amp; Burn</span></a>
+ <nav class="nav" aria-label="메뉴">
+  <a class="wide" href="#how"><span class="ko">쓰는 법</span><span class="en">How it works</span></a>
+  <a class="wide" href="#pet"><span class="ko">반려동물</span><span class="en">Pets</span></a>
+  <a href="privacy/"><span class="ko">개인정보</span><span class="en">Privacy</span></a>
+  <span class="lg" role="group" aria-label="언어 · Language"><button type="button" id="lgKo" data-l="ko">한</button><button type="button" id="lgEn" data-l="en">EN</button></span>
+ </nav>
+</div></header>
 
-<!-- ───────────── 한국어 ───────────── -->
-<section id="ko" lang="ko">
-<p class="meta">시행일: 2026년 12월 29일</p>
+<main>
+<section class="hero"><div class="wrap">
+ <div>
+  <h1 class="say" id="say" aria-live="polite"><span class="f">후라이드치킨 1조각</span>은<br>스쿼트 <span class="v">952회</span>.</h1>
+  <div class="exs" id="exs" role="group" aria-label="운동 · Workout"></div>
+  <div class="fr" id="fr" role="group" aria-label="음식 · Food"></div>
+  <div class="hint"><label for="kg"><span class="ko">몸무게</span><span class="en">Weight</span><input type="range" id="kg" min="40" max="130" step="1" value="70"></label><output id="kgo" for="kg">70 kg</output><span class="ko">음식을 한 번 더 누르면 하나 더</span><span class="en">Tap a food again to add one more</span></div>
+  <p class="lead ko">먹은만큼 홈트는 먹은 칼로리를 집에서 할 운동으로 바꿔 보여 주는 앱이에요. 많으면 집에서 10분 + 걷기처럼 할 만하게 나눠 줘요.</p>
+  <p class="lead en">Eat &amp; Burn turns the calories you ate into a workout you can do at home. Too much? It splits it into 10 minutes at home plus a walk.</p>
+  <span class="soon"><i></i><span class="ko">Google Play 곧 나와요</span><span class="en">Coming soon to Google Play</span></span>
+ </div>
+ <div class="vid" id="vid">
+  <video id="hv" muted playsinline loop preload="auto" poster="img/video/hero.webp" aria-label="거실에서 강아지와 스쿼트하는 사람 · Squats at home with a puppy"><source src="img/video/hero.mp4" type="video/mp4"></video>
+  <span class="aiv"><span class="ko">AI로 만든 영상</span><span class="en">AI-generated video</span></span>
+  <button type="button" class="pp" aria-label="영상 멈추기 · Pause video"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
+  <div class="pst">
+   <p class="ko"><b>댕댕이·냥냥이도 같이</b>거실 매트 하나면 돼요</p>
+   <p class="en"><b>Your dog or cat joins in</b>All you need is a mat</p>
+   <img class="dog" src="img/dog.webp" width="360" height="360" alt="">
+   <img class="cat" src="img/cat.webp" width="360" height="360" alt="">
+  </div>
+  <div class="stk" id="stk"><img src="img/food/drum.webp" width="320" height="320" alt=""></div>
+ </div>
+</div></section>
 
-<div class="sum"><b>한눈에 보기</b>
-<ul>
-<li>가입·로그인이 없습니다.</li>
-<li>기록은 <b>사용자의 휴대폰 안에만</b> 저장됩니다. 개발자 서버가 없어 개발자도 볼 수 없습니다.</li>
-<li>건강 자료를 팔거나, 다른 회사와 나누거나, 광고에 쓰지 않습니다.</li>
-<li>바코드·사진 AI·말로 넣기는 사용자가 쓸 때만 필요한 만큼 밖으로 보냅니다(아래 4번).</li>
-</ul></div>
+<section class="band how" id="how"><div class="wrap">
+ <h2 class="ko">넣고, 고르고, 하면 끝</h2>
+ <h2 class="en">Log it, pick it, do it</h2>
+ <p class="lede ko">식단표도, 가입도 없어요. 하루에 보는 숫자는 하나예요.</p>
+ <p class="lede en">No meal plans, no sign-up. One number a day.</p>
+ <div class="rail">
+  <div>
+   <div class="ph"><img class="ko" src="img/app/ko_eat.webp" width="600" height="1200" loading="lazy" alt="먹은 것 기록 화면"><img class="en" src="img/app/en_eat.webp" width="600" height="1200" loading="lazy" alt="Food log screen"></div>
+   <h3 class="ko">먹은 것 넣기</h3><h3 class="en">Log what you ate</h3>
+   <p class="ko">음식 530여 가지에서 고르면 칼로리가 바로 들어가요. 말로, 바코드로도 넣어요.</p>
+   <p class="en">Pick from 530+ foods and the calories go straight in. Or say it, or scan a barcode.</p>
+  </div>
+  <div>
+   <div class="ph"><img class="ko" src="img/app/ko_ex.webp" width="600" height="1200" loading="lazy" alt="운동으로 바꾸기 화면"><img class="en" src="img/app/en_ex.webp" width="600" height="1200" loading="lazy" alt="Workout screen"></div>
+   <h3 class="ko">운동으로 바꾸기</h3><h3 class="en">Turn it into moves</h3>
+   <p class="ko">남은 칼로리를 「집에서 10분 + 걷기」처럼 할 만하게 나눠 줘요. 절반만, 100 kcal만 골라도 돼요.</p>
+   <p class="en">What's left gets split into something doable, like 10 minutes at home plus a walk. Do it all, half, or just 100 kcal.</p>
+  </div>
+  <div>
+   <div class="ph"><img class="ko" src="img/app/ko_home.webp" width="600" height="1200" loading="lazy" alt="오늘 태우면 좋은 칼로리 화면"><img class="en" src="img/app/en_home.webp" width="600" height="1200" loading="lazy" alt="Today screen"></div>
+   <h3 class="ko">이렇게 하면 끝</h3><h3 class="en">Here's how you finish</h3>
+   <p class="ko">첫 화면에 오늘 태우면 좋은 칼로리와 「오늘은 이렇게 하면 끝나요」가 떠요. 덜 먹은 날은 그만큼 쳐 줘요.</p>
+   <p class="en">The home screen shows today's number and a plan to finish it. Eat less, and that counts too.</p>
+  </div>
+ </div>
+</div></section>
 
-<h2>1. 누가 만들었나요</h2>
-<p>「먹은만큼 홈트」(영문 이름 Eat &amp; Burn, 이하 “앱”)는 개인 개발자가 만들고 운영합니다. 개발자 이름은 Google Play 의 앱 정보(개발자 연락처)에 나와 있습니다.</p>
-<p>개인정보 문의: Google Play 앱 정보의 개발자 메일, 또는 <a href="https://github.com/Safetybobbob/eatburn/issues">GitHub 문의 창구(Issues)</a></p>
+<section class="band any" id="anyone"><div class="wrap">
+ <h2 class="ko">누구나 할 수 있어요</h2>
+ <h2 class="en">Anyone can do this</h2>
+ <p class="lede ko">기구도, 넓은 자리도 필요 없어요. 매트 하나 깔 만큼이면 돼요.</p>
+ <p class="lede en">No equipment, no big space. Just room for one mat.</p>
+ <div class="clips">
+  <div>
+   <div class="clip"><video class="cv" muted playsinline loop preload="none" poster="img/video/lunge.webp" aria-label="거실에서 고양이와 런지하는 50대 · Lunges at home with a cat"><source src="img/video/lunge.mp4" type="video/mp4"></video><span class="aiv"><span class="ko">AI로 만든 영상</span><span class="en">AI-generated video</span></span><button type="button" class="pp" aria-label="영상 멈추기 · Pause video"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button></div>
+   <h3 class="ko">퇴근하고 런지 몇 번</h3><h3 class="en">A few lunges after work</h3>
+   <p class="ko">고양이가 참견해도 괜찮아요.</p><p class="en">Even if the cat gets in the way.</p>
+  </div>
+  <div>
+   <div class="clip"><video class="cv" muted playsinline loop preload="none" poster="img/video/stretch.webp" aria-label="창가에서 강아지와 스트레칭하는 60대 · Stretching by the window with a puppy"><source src="img/video/stretch.mp4" type="video/mp4"></video><span class="aiv"><span class="ko">AI로 만든 영상</span><span class="en">AI-generated video</span></span><button type="button" class="pp" aria-label="영상 멈추기 · Pause video"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button></div>
+   <h3 class="ko">아침엔 천천히 스트레칭</h3><h3 class="en">A slow morning stretch</h3>
+   <p class="ko">숨차지 않은 운동부터 골라도 돼요.</p><p class="en">Start with something that won’t leave you breathless.</p>
+  </div>
+ </div>
+</div></section>
 
-<h2>2. 앱이 다루는 정보</h2>
-<h3>2-1. 사용자가 직접 넣는 정보</h3>
-<ul>
-<li>성별, 나이, 키, 몸무게, 목표 몸무게</li>
-<li>먹은 음식과 시간, 한 운동(종류·횟수·시간·칼로리)</li>
-<li>(선택) GLP-1 주사 기록: 주사한 날, 용량, 그날 속 상태</li>
-<li>(선택) 사진 인식에 쓸 사용자 본인의 AI 키</li>
-</ul>
-<p>모두 하루 칼로리 계산, 목표까지 남은 날 계산, 기록 화면을 보여 주는 데만 씁니다.</p>
+<section class="band"><div class="wrap">
+ <h2 class="ko">운동 칼로리를 부풀리지 않아요</h2>
+ <h2 class="en">Workout calories, not inflated</h2>
+ <p class="lede ko">가만히 있어도 쓰는 칼로리는 이미 하루 기준에 들어 있어요. 그래서 운동은 그 위로 더 쓴 몫만 세고, 평소 생활 걸음 3,000보도 빼요. 숫자가 작아 보여도 그게 실제예요.</p>
+ <p class="lede en">What you burn just by being alive is already in your daily baseline. So a workout counts only what it adds on top, and your first 3,000 everyday steps are left out. Smaller numbers, real numbers.</p>
+ <div class="cmp" id="cmp"></div>
+</div></section>
 
-<h3>2-2. Health Connect 에서 읽는 정보 (연결했을 때만)</h3>
-<p>사용자가 Health Connect 연결을 허락한 경우에만, 허락한 항목만 <b>읽습니다</b>. 삼성 헬스·체중계 앱·워치 등이 Health Connect 에 넣은 자료가 여기에 포함됩니다. 앱은 Health Connect 에 자료를 <b>쓰지(기록하지) 않습니다</b>.</p>
-<table>
-<tr><th>읽는 자료</th><th>쓰는 곳</th></tr>
-<tr><td>몸무게</td><td>하루 기준 칼로리, 목표까지 남은 kg·날, 몸무게 그래프, 새 몸무게 알림</td></tr>
-<tr><td>체지방률</td><td>기록 화면에 함께 보여 주기</td></tr>
-<tr><td>걸음 수</td><td>걸어서 태운 칼로리 계산</td></tr>
-<tr><td>운동 기록 <small>(종류·시간)</small></td><td>워치나 다른 앱에서 한 운동을 오늘 운동에 넣기</td></tr>
-<tr><td>활동 칼로리 · 총 소모 칼로리</td><td>그 운동으로 태운 칼로리 계산</td></tr>
-<tr><td>잠 시간</td><td>어젯밤 잠 시간 보여 주기, 잠이 짧은 날 도움말</td></tr>
-</table>
+<section class="band pet" id="pet"><div class="wrap pgrid">
+ <div class="pvis">
+  <div class="ph"><img class="ko" src="img/app/ko_pet.webp" width="600" height="1200" loading="lazy" alt="콩이와 같이 빼기 화면"><img class="en" src="img/app/en_pet.webp" width="600" height="1200" loading="lazy" alt="Together screen with a dog"></div>
+  <img class="dog" src="img/dog.webp" width="360" height="360" loading="lazy" alt="강아지 · Dog">
+  <img class="cat" src="img/cat.webp" width="360" height="360" loading="lazy" alt="고양이 · Cat">
+ </div>
+ <div>
+  <h2 class="ko">댕댕이·냥냥이와<br>같이 빼기</h2>
+  <h2 class="en">Get fit together<br>with your pet</h2>
+  <p class="lede ko" style="color:#6b5a4c">몸무게와 나이를 넣으면 하루에 먹을 양과 움직일 양을 알려 줘요. 밥·산책·놀이·간식은 누르기만 하면 기록 끝. 같이 걸으면 내 운동도 같이 들어가요.</p>
+  <p class="lede en" style="color:#6b5a4c">Add your dog's or cat's weight and age to see how much to feed and move each day. Meals, walks, play and treats are one tap each, and a walk together counts for you too.</p>
+  <div class="acts">
+   <div><img src="img/bowl.webp" width="200" height="200" loading="lazy" alt=""><span class="ko">밥</span><span class="en">Meal</span></div>
+   <div><img src="img/paw.webp" width="200" height="200" loading="lazy" alt=""><span class="ko">산책</span><span class="en">Walk</span></div>
+   <div><img src="img/yarn.webp" width="200" height="200" loading="lazy" alt=""><span class="ko">놀이</span><span class="en">Play</span></div>
+   <div><img src="img/chew.webp" width="200" height="200" loading="lazy" alt=""><span class="ko">간식</span><span class="en">Treat</span></div>
+  </div>
+  <p class="fine ko">간식 90여 가지를 고르면 칼로리가 들어가고, 주면 안 되는 음식은 바로 알려 줘요. 반려동물 칼로리는 어림값이니, 아픈 곳이 있으면 수의사와 먼저 상의하세요.</p>
+  <p class="fine en">Pick from 90+ treats, with an instant warning for foods pets must not eat. Pet calories are estimates; if your pet has a health problem, ask your vet first.</p>
+ </div>
+</div></section>
 
-<h3>2-3. 앱이 모으지 않는 정보</h3>
-<p>이름, 전화번호, 주소, 위치, 연락처, 광고 ID 를 모으지 않습니다. 사용 분석 도구나 광고 도구를 넣지 않았습니다.</p>
+<section class="band" style="background:#fff"><div class="wrap">
+ <h2 class="ko">넣는 방법은 편한 대로</h2>
+ <h2 class="en">Log it your way</h2>
+ <div class="feats">
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><b class="ko">말로 넣기</b><b class="en">Say it</b><p class="ko">“김밥 한 줄이랑 라면”처럼 말하면 알아서 나눠 넣어요.</p><p class="en">Say “a bagel and a latte” and it splits them up for you.</p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16 6v12M20 6v12"/></svg><b class="ko">바코드</b><b class="en">Barcode</b><p class="ko">과자·음료 바코드를 찍으면 제품 칼로리를 찾아 줘요.</p><p class="en">Scan a snack or drink to look up its calories.</p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><b class="ko">사진으로</b><b class="en">Photo</b><p class="ko">내 AI 키를 넣으면 음식 사진만 찍어도 찾아 줘요. (선택)</p><p class="en">Add your own AI key and a food photo is enough. (Optional)</p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12h-4l-3 7-4-14-3 7H2"/></svg><b>Health Connect</b><p class="ko">체중계·워치의 몸무게, 걸음이 저절로 들어와요.</p><p class="en">Weight and steps from your scale or watch, filled in for you.</p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="4"/><path d="M9 6l1-3h4l1 3M9 18l1 3h4l1-3M12 9.5V12l1.5 1.5"/></svg><b class="ko">갤럭시 워치</b><b class="en">Galaxy Watch</b><p class="ko">남은 칼로리와 운동을 손목에서 봐요.</p><p class="en">See what's left and your workout on your wrist.</p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><b class="ko">횟수는 앱이</b><b class="en">Reps counted</b><p class="ko">세트·횟수·쉬는 시간을 앱이 세고 소리로 알려 줘요.</p><p class="en">Sets, reps and rest are counted and called out for you.</p></div>
+ </div>
+</div></section>
 
-<h2>3. 어디에, 얼마나 보관하나요</h2>
-<ul>
-<li>모든 기록은 휴대폰 안 앱 전용 저장 공간에만 저장됩니다.</li>
-<li>사용자가 지우거나 앱을 삭제할 때까지 보관되며, 앱을 삭제하면 함께 지워집니다.</li>
-<li>백업 파일은 사용자가 직접 「백업 받기」를 누를 때만 만들어지고, 저장할 곳도 사용자가 고릅니다. 백업 파일에는 AI 키가 들어가지 않습니다.</li>
-</ul>
+<section class="band prom"><div class="wrap">
+ <h2 class="ko">가입 없이.<br>광고 없이.<br>기록은 내 폰에만.</h2>
+ <h2 class="en">No sign-up.<br>No ads.<br>Records stay on your phone.</h2>
+ <div class="three">
+  <div><h3 class="ko">설치하고 바로</h3><h3 class="en">Install and go</h3><p class="ko">이름·전화번호·위치를 묻지 않아요.</p><p class="en">No name, phone number or location asked.</p></div>
+  <div><h3 class="ko">백업도 내가 직접</h3><h3 class="en">You hold the backup</h3><p class="ko">먹은 것·몸무게 기록을 우리에게 보내지 않아요. 휴대폰을 바꿀 때는 백업 파일을 직접 만들어 옮겨요.</p><p class="en">Your food and weight records are never sent to us. To switch phones, you make a backup file and move it yourself.</p></div>
+  <div><h3 class="ko">팔지 않아요</h3><h3 class="en">Never sold</h3><p class="ko">건강 기록을 팔거나, 나누거나, 광고에 쓰지 않아요.</p><p class="en">Health records are never sold, shared or used for ads.</p></div>
+ </div>
+ <p class="more ko">자세한 내용은 <a href="privacy/">개인정보처리방침</a>에 있어요.</p>
+ <p class="more en">The details are in the <a href="privacy/#en">privacy policy</a>.</p>
+ <p class="note ko">이 앱은 운동과 식사 기록을 돕는 앱이며, 병을 진단하거나 치료하지 않아요. 칼로리와 운동량은 일반적인 계산으로 낸 어림값이고, 몸 상태에 따라 다를 수 있어요. 지병이 있거나 약을 먹는 분은 운동·식단을 바꾸기 전에 의사와 상의하세요.</p>
+ <p class="note en">This app helps you log meals and exercise. It does not diagnose or treat any condition. Calories and workout amounts are general estimates and differ from person to person. If you have a health condition or take medicine, talk to your doctor before changing how you eat or exercise.</p>
+</div></section>
+</main>
 
-<h2>4. 밖으로 보내는 경우 (사용자가 그 기능을 쓸 때만)</h2>
-<table>
-<tr><th>기능</th><th>보내는 것 · 받는 곳</th></tr>
-<tr><td>바코드로 찾기</td><td>바코드 숫자만 → Open Food Facts(공개 음식 정보 사이트). 음식 이름·칼로리를 찾는 데 씁니다.</td></tr>
-<tr><td>사진으로 찾기</td><td>사용자가 설정에 AI 키를 넣은 경우에만, 찍은 음식 사진 → 사용자가 고른 AI 회사(Google Gemini 또는 Anthropic Claude). 사용자 본인의 키로 보내며, 그 회사의 개인정보처리방침이 적용됩니다. 건강 자료는 보내지 않습니다.</td></tr>
-<tr><td>말로 넣기</td><td>휴대폰에 있는 음성 인식 기능(보통 Google 음성 인식)이 말을 글자로 바꿉니다. 앱은 바뀐 글자만 받습니다.</td></tr>
-<tr><td>갤럭시 워치</td><td>오늘 남은 칼로리, 운동 목록·횟수 → 사용자 본인의 워치. Google Play 서비스의 워치 연결 기능으로 내 휴대폰과 내 워치 사이에서만 주고받습니다.</td></tr>
-</table>
-<p>이 밖에는 어떤 정보도 개발자나 다른 회사로 보내지 않습니다. 밖으로 보낼 때는 암호화된 연결(HTTPS)을 씁니다.</p>
+<footer><div class="wrap">
+ <a class="brand" href="#"><img src="img/icon.png" alt="" width="36" height="36"><span class="ko">먹은만큼 홈트</span><span class="en">Eat &amp; Burn</span></a>
+ <a href="privacy/"><span class="ko">개인정보처리방침</span><span class="en">Privacy policy</span></a>
+ <a href="https://github.com/Safetybobbob/eatburn/issues"><span class="ko">문의하기 (GitHub)</span><span class="en">Contact (GitHub)</span></a>
+ <small><span>© 2026 <span class="ko">먹은만큼 홈트</span><span class="en">Eat &amp; Burn</span></span><span><span class="ko">글꼴</span><span class="en">Font</span> Pretendard (<a href="img/pretendard-OFL.txt">SIL OFL 1.1</a>)</span></small>
+</div></footer>
 
-<h2>5. Health Connect 자료의 사용 제한</h2>
-<p>Health Connect 에서 읽은 자료는 Google Play 의 Health Connect 권한 정책(사용 제한 요건 포함)을 따릅니다.</p>
-<ul>
-<li>위 2-2 표의 기능에만 쓰고, 다른 목적으로 쓰지 않습니다.</li>
-<li>팔지 않고, 광고·마케팅에 쓰지 않으며, 다른 회사와 나누지 않습니다.</li>
-<li>신용·보험·고용 판단 등에 쓰지 않습니다.</li>
-<li>휴대폰 밖으로 보내지 않으며, 사람(개발자 포함)이 읽지 않습니다.</li>
-</ul>
-
-<h2>6. 앱이 쓰는 권한</h2>
-<ul>
-<li><b>Health Connect 읽기</b>: 위 2-2 표의 자료</li>
-<li><b>알림</b>: 식사 알림, 워치에 뜨는 오늘 칼로리 카드</li>
-<li><b>휴대폰 켤 때 실행</b>: 휴대폰을 다시 켠 뒤 알림 시간을 다시 맞추기</li>
-<li><b>인터넷</b>: 바코드 찾기, 사진 AI</li>
-<li><b>저장 공간</b>(옛 안드로이드만): 백업 파일 저장</li>
-</ul>
-<p>카메라는 휴대폰의 카메라 앱을 불러 쓰고, 앱이 카메라·마이크 권한을 따로 갖지 않습니다.</p>
-
-<h2>7. 끄는 법 · 지우는 법</h2>
-<ul>
-<li>Health Connect 연결 끄기: 휴대폰 설정 › Health Connect › 앱 권한 › 먹은만큼 홈트 에서 언제든 끌 수 있습니다.</li>
-<li>기록 지우기: 앱 설정의 「기록 모두 지우기」를 누르면 휴대폰에 저장된 기록이 모두 지워집니다.</li>
-<li>앱을 삭제하면 앱이 저장한 기록이 모두 지워집니다.</li>
-<li>개발자 서버에 저장된 사용자 정보가 없으므로, 따로 삭제 요청을 할 정보는 없습니다. 궁금한 점은 위 1번의 문의처로 물어 주세요.</li>
-</ul>
-
-<h2>8. 어린이</h2>
-<p>이 앱은 만 14세 미만 어린이를 위해 만든 앱이 아닙니다.</p>
-
-<h2>9. 바뀔 때</h2>
-<p>이 방침이 바뀌면 이 페이지에 바뀐 내용과 시행일을 함께 올립니다.</p>
-
-<div class="box">이 앱은 운동과 식사 기록을 돕는 도구이며, 병을 진단하거나 치료하지 않습니다. 약 용량·주사 날짜는 처방한 의사를 따르세요.</div>
-</section>
-
-<hr>
-
-<!-- ───────────── English ───────────── -->
-<section id="en" lang="en">
-<h1 style="margin-top:20px">Eat &amp; Burn — Privacy Policy</h1>
-<p class="meta">Effective date: December 29, 2026</p>
-
-<div class="sum"><b>At a glance</b>
-<ul>
-<li>No sign-up or login.</li>
-<li>Your records are stored <b>only on your phone</b>. There is no developer server, so the developer cannot see them.</li>
-<li>Health data is never sold, shared with other companies or used for ads.</li>
-<li>Barcode, photo AI and voice input send only what they need, and only when you use them (section 4).</li>
-</ul></div>
-
-<h2>1. Who we are</h2>
-<p>Eat &amp; Burn (Korean name 「먹은만큼 홈트」, “the app”) is made and run by an individual developer. The developer name is shown in the app details (developer contact) on Google Play.</p>
-<p>Privacy contact: the developer email in the Google Play app details, or <a href="https://github.com/Safetybobbob/eatburn/issues">GitHub Issues</a></p>
-
-<h2>2. Information the app handles</h2>
-<h3>2-1. What you enter</h3>
-<ul>
-<li>Sex, age, height, weight, goal weight</li>
-<li>Foods eaten and when; workouts (type, reps, time, calories)</li>
-<li>(Optional) GLP-1 injection log: date, dose, how you felt that day</li>
-<li>(Optional) Your own AI key for photo recognition</li>
-</ul>
-<p>All of it is used only to work out daily calories, the days to your goal and to show your records.</p>
-
-<h3>2-2. What the app reads from Health Connect (only if you connect it)</h3>
-<p>Only when you allow it, and only the types you allow, the app <b>reads</b> the data below. This includes data that Samsung Health, scale apps or watches have put into Health Connect. The app <b>never writes</b> to Health Connect.</p>
-<table>
-<tr><th>Data read</th><th>Used for</th></tr>
-<tr><td>Weight</td><td>Daily calorie target, kg and days left to your goal, weight chart, new-weight notice</td></tr>
-<tr><td>Body fat</td><td>Shown on the records screen</td></tr>
-<tr><td>Steps</td><td>Calories burned by walking</td></tr>
-<tr><td>Exercise sessions <small>(type, time)</small></td><td>Adding workouts done on a watch or another app to today</td></tr>
-<tr><td>Active / total calories burned</td><td>Calories burned by those workouts</td></tr>
-<tr><td>Sleep time</td><td>Showing last night's sleep, and a tip on short-sleep days</td></tr>
-</table>
-
-<h3>2-3. What the app does not collect</h3>
-<p>No name, phone number, address, location, contacts or advertising ID. The app contains no analytics or ad SDKs.</p>
-
-<h2>3. Where and how long data is kept</h2>
-<ul>
-<li>All records are kept in the app's private storage on your phone.</li>
-<li>They stay until you delete them or uninstall the app; uninstalling removes them.</li>
-<li>A backup file is made only when you tap “Download backup”, and you choose where it is saved. Backups never include your AI key.</li>
-</ul>
-
-<h2>4. When data leaves your phone (only when you use the feature)</h2>
-<table>
-<tr><th>Feature</th><th>What is sent, and to whom</th></tr>
-<tr><td>Barcode lookup</td><td>Only the barcode number → Open Food Facts (an open food database), to find the food name and calories.</td></tr>
-<tr><td>Photo lookup</td><td>Only if you entered an AI key: the food photo you take → the AI company you chose (Google Gemini or Anthropic Claude), sent with your own key and covered by that company's privacy policy. No health data is sent.</td></tr>
-<tr><td>Voice input</td><td>Your phone's speech recognition service (usually Google) turns speech into text. The app receives only the text.</td></tr>
-<tr><td>Galaxy Watch</td><td>Today's remaining calories and workout list/reps → your own watch, exchanged only between your phone and your watch through Google Play services.</td></tr>
-</table>
-<p>Nothing else is sent to the developer or any other company. Network traffic uses encrypted connections (HTTPS).</p>
-
-<h2>5. Limited use of Health Connect data</h2>
-<p>Data read from Health Connect is handled in line with the Google Play Health Connect Permissions policy, including its Limited Use requirements.</p>
-<ul>
-<li>It is used only for the features in table 2-2, and for nothing else.</li>
-<li>It is not sold, not used for advertising or marketing, and not shared with other companies.</li>
-<li>It is not used for credit, insurance or employment decisions.</li>
-<li>It never leaves your phone and is not read by any person, including the developer.</li>
-</ul>
-
-<h2>6. Permissions</h2>
-<ul>
-<li><b>Health Connect read</b>: the data in table 2-2</li>
-<li><b>Notifications</b>: meal reminders, today's calorie card on your watch</li>
-<li><b>Run at startup</b>: to set reminder times again after the phone restarts</li>
-<li><b>Internet</b>: barcode lookup and photo AI</li>
-<li><b>Storage</b> (older Android only): saving backup files</li>
-</ul>
-<p>The camera is used through your phone's camera app; the app itself holds no camera or microphone permission.</p>
-
-<h2>7. Turning things off and deleting data</h2>
-<ul>
-<li>Health Connect: Phone Settings › Health Connect › App permissions › Eat &amp; Burn, at any time.</li>
-<li>“Delete all records” in the app settings removes everything stored on your phone.</li>
-<li>Uninstalling the app removes all of its records.</li>
-<li>The developer holds no user data on any server, so there is nothing else to request for deletion. Questions are welcome through the contact in section 1.</li>
-</ul>
-
-<h2>8. Children</h2>
-<p>The app is not made for children under 14.</p>
-
-<h2>9. Changes</h2>
-<p>If this policy changes, the new version and its effective date will be posted on this page.</p>
-
-<div class="box">This app helps you log exercise and meals. It does not diagnose or treat any condition. For medicine doses and injection days, follow your prescribing doctor.</div>
-</section>
-
-<footer>© 2026 먹은만큼 홈트 · Eat &amp; Burn</footer>
-</div>
+<script>
+{
+const d=document.documentElement,$=s=>document.querySelector(s),EN=()=>d.getAttribute('data-l')==='en';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* 음식: 앱 음식표 값 · [키, 이름, 단위(한), 영어 하나, 영어 여럿, kcal, 영어 짧은 이름] */
+const FD=[['drum','후라이드치킨','조각','piece of fried chicken','pieces of fried chicken',250,'Chicken'],['ramen','라면','봉지','pack of instant ramen','packs of instant ramen',500,'Ramen'],
+ ['tteokbokki','떡볶이','인분','plate of tteokbokki','plates of tteokbokki',480,'Tteokbokki'],['kimbap','김밥','줄','kimbap roll','kimbap rolls',480,'Kimbap'],
+ ['pizza','피자','조각','slice of pizza','slices of pizza',285,'Pizza'],['burger','치즈버거','개','cheeseburger','cheeseburgers',550,'Burger'],
+ ['beer','맥주','캔','can of beer (500 ml)','cans of beer (500 ml)',190,'Beer'],['latte','카페라떼','잔','caffe latte','caffe lattes',190,'Latte'],
+ ['donut','도넛','개','doughnut','doughnuts',250,'Doughnut'],['icecream','아이스크림','개','ice cream','ice creams',200,'Ice cream'],['cake','케이크','조각','slice of cake','slices of cake',350,'Cake']];
+/* 운동: 앱과 같은 MET · 스쿼트 1회 3초 · (MET−1) × 몸무게 */
+const EX=[['squat','스쿼트','Squats',5.5,3],['walk','걷기','Walking',3.5,0],['jog','달리기','Running',8,0],['jumprope','줄넘기','Jump rope',11,0]];
+let st={f:'drum',q:1,e:'squat',kg:70};
+try{const s=JSON.parse(localStorage.getItem('eb.h')||'null');if(s&&FD.some(f=>f[0]===s.f)&&EX.some(e=>e[0]===s.e)&&s.q>=1&&s.q<=9&&s.kg>=40&&s.kg<=130)st=s}catch(e){}
+const keep=()=>{try{localStorage.setItem('eb.h',JSON.stringify(st))}catch(e){}};
+const n=x=>Math.round(x).toLocaleString(EN()?'en-US':'ko-KR');
+const tm=m=>{m=Math.max(1,Math.round(m));const h=Math.floor(m/60),r=m%60;return EN()?(h?h+' h'+(r?' '+r+' min':''):m+' min'):(h?h+'시간'+(r?' '+r+'분':''):m+'분')};
+const josa=w=>{const c=w.charCodeAt(w.length-1);return c>=0xAC00&&c<=0xD7A3&&(c-0xAC00)%28?'은':'는'};
+const food=()=>FD.find(f=>f[0]===st.f),kcal=()=>food()[5]*st.q;
+/* 운동 하나의 값: 스쿼트는 횟수, 나머지는 분 */
+const val=e=>{const k=kcal(),kg=st.kg;return e[4]?k/((e[3]-1)*kg*e[4]/3600):k/((e[3]-1)*kg/60)};
+const show=(e,v)=>e[4]?(EN()?n(v)+' squats':n(v)+'회'):EN()?tm(v)+' of '+(e[0]==='walk'?'walking':e[0]==='jog'?'running':'jump rope'):tm(v);
+let shown=null,raf=0;
+function say(anim){const f=food(),e=EX.find(x=>x[0]===st.e),to=val(e);
+ const head=EN()?`<span class="f">${st.q} ${st.q>1?f[4]:f[3]}</span> ${st.q>1?"are":"is"}<br>`:`<span class="f">${f[1]} ${st.q}${f[2]}</span>${josa(f[2])}<br>${e[1]} `;
+ const paint=v=>{$('#say').innerHTML=head+`<span class="v">${show(e,v)}</span>.`};
+ cancelAnimationFrame(raf);
+ if(!anim||RM||shown==null){paint(to);shown=to;return}
+ const from=shown,t0=performance.now();shown=to;
+ const step=t=>{const p=Math.min(1,(t-t0)/480),k=1-Math.pow(1-p,3);paint(from+(to-from)*k);if(p<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+function chips(){$('#exs').innerHTML=EX.map(e=>`<button type="button" id="ex-${e[0]}" data-e="${e[0]}" aria-pressed="${st.e===e[0]}"><b>${EN()?e[2]:e[1]}</b><span>${e[4]?(EN()?n(val(e))+' reps':n(val(e))+'회'):tm(val(e))}</span></button>`).join('')}
+function foods(){$('#fr').innerHTML=FD.map(f=>`<button type="button" id="fd-${f[0]}" data-f="${f[0]}" aria-pressed="${st.f===f[0]}"><img src="img/food/${f[0]}.webp" width="320" height="320" alt=""><span>${EN()?f[6]:f[1]}</span>${st.f===f[0]&&st.q>1?`<i>${st.q}</i>`:''}</button>`).join('')}
+function rest(){$('#kgo').textContent=EN()?st.kg+' kg ('+Math.round(st.kg*2.2046)+' lb)':st.kg+' kg';$('#kg').value=st.kg}
+function sticker(){const s=$('#stk'),im=s.querySelector('img');if(!im.src.endsWith(st.f+'.webp')){im.src='img/food/'+st.f+'.webp';s.classList.remove('pop');void s.offsetWidth;s.classList.add('pop')}}
+function all(anim){say(anim);chips();foods();rest();sticker()}
+function drawCmp(){const kg=70,w=[['70kg가 30분 걸으면','A 70 kg person walking 30 min',3.5,30],['70kg가 10분 줄넘기하면','A 70 kg person jumping rope 10 min',11,10]];
+ $('#cmp').innerHTML=w.map(x=>{const g=x[2]*kg*x[3]/60,m=(x[2]-1)*kg*x[3]/60;return `<div><h3>${EN()?x[1]:x[0]}</h3>
+  <div class="cb"><span>${EN()?'Common math: MET × weight × time':'흔한 계산: MET × 몸무게 × 시간'}</span><strong>${n(g)} kcal</strong><i><s style="width:100%"></s></i></div>
+  <div class="cb me"><span>${EN()?'Eat & Burn: only what the workout adds':'먹은만큼 홈트: 운동으로 더 쓴 몫만'}</span><strong>${n(m)} kcal</strong><i><s style="width:${m/g*100}%"></s></i></div></div>`}).join('')}
+function lang(l,save){d.setAttribute('data-l',l);d.lang=l;$('#lgKo').setAttribute('aria-pressed',l==='ko');$('#lgEn').setAttribute('aria-pressed',l==='en');if(save)try{localStorage.setItem('eb.l',l)}catch(e){}all(false);drawCmp()}
+$('#fr').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;const k=b.dataset.f;if(st.f===k)st.q=st.q>=9?1:st.q+1;else{st.f=k;st.q=1}keep();all(true)});
+$('#exs').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(!b)return;st.e=b.dataset.e;keep();shown=null;all(false)});
+$('#kg').addEventListener('input',e=>{st.kg=+e.target.value;keep();all(false)});
+document.querySelector('.lg').addEventListener('click',e=>{const l=e.target.getAttribute('data-l');if(l)lang(l,true)});
+/* 영상: 파일이 있으면 틀고, 없거나 못 틀면 반려동물 그림 */
+const v=$('#hv'),box=$('#vid');
+v.querySelector('source').addEventListener('error',()=>box.classList.add('nov'));
+/* 보일 때만 틀고, 단추로 멈춤 */
+document.querySelectorAll('.vid video,.clip video').forEach(x=>{const b=x.parentNode.querySelector('.pp');let stop=RM;
+ const mark=()=>b.classList.toggle('off',x.paused);x.addEventListener('play',mark);x.addEventListener('pause',mark);mark();
+ b.addEventListener('click',()=>{stop=!x.paused;stop?x.pause():x.play().catch(()=>{})});
+ new IntersectionObserver(s=>s.forEach(o=>{if(!o.isIntersecting)x.pause();else if(!stop)x.play().catch(()=>{})}),{threshold:.25}).observe(x)});
+lang(d.getAttribute('data-l')==='en'?'en':'ko');
+}
+</script>
 </body>
 </html>
